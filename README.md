@@ -64,24 +64,14 @@ I enjoy solving real-world problems, exploring emerging technologies, and develo
 ### 1. EconoMind AI
 **Real-Time Economic Intelligence Through Big Data, AI & Predictive Analytics**
 
-- Real-time data ingestion using Apache Kafka.
-- Large-scale data processing using Apache Spark and PySpark.
-- AI-powered market risk prediction and analytics.
-- RAG-based AI assistant for economic insights.
-
 ### 2. Credit Card Fraud Detection
 **Machine Learning | XGBoost | Python**
 
-- Developed a machine learning model to identify fraudulent transactions.
-- Applied data preprocessing and feature engineering.
-- Used XGBoost for fraud classification and prediction.
 
 ### 3. Job Market Trend Analysis
 **Python | Pandas | NumPy | Data Visualization**
 
-- Analyzed job market data to identify employment trends.
-- Performed exploratory data analysis (EDA).
-- Extracted insights into in-demand skills and job opportunities.
+**and multiple projects**
 
 ---
 
