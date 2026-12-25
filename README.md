@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Kartik Lakhera
 
-### 🤖 Aspiring AI/ML Engineer | Big Data & Data Engineering Enthusiast
+### 🤖 Aspiring AI/ML Engineer 
 
-🎓 **B.Tech Computer Science Engineering (Big Data)**  
+🎓 **B.Tech Computer Science Engineering **  
 🏛️ **BML Munjal University** | Class of 2027
 
 I'm an aspiring **AI/ML Engineer** passionate about building intelligent solutions using Artificial Intelligence, Machine Learning, and Big Data technologies.
